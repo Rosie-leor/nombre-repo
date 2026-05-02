@@ -1,0 +1,123 @@
+/**
+ * CONTENEDOR DE TABLA
+ * -------------------------------------------------------
+ * Define el contenedor principal que envuelve la tabla
+ * de canalizaciones mostrada en la vista del coordinador.
+ * Controla el ancho, margen y tipografia general.
+ */
+.table-container {
+    width: 100%;
+    margin: 30px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/**
+ * TABLA PRINCIPAL
+ * -------------------------------------------------------
+ * Estilos generales de la tabla que muestra la
+ * informacion de las canalizaciones registradas.
+ */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 5px rgb(255, 255, 255);
+}
+
+/**
+ * ENCABEZADO DE LA TABLA
+ * -------------------------------------------------------
+ * Define el estilo visual de las celdas del encabezado,
+ * incluyendo color de fondo, tipografia y separacion.
+ */
+.table thead th {
+    color: white; 
+    background-color: #3c3c3c; 
+    padding: 10px;
+    text-align: left;
+    border-bottom: 2px solid #ddd;
+}
+
+/**
+ * PRIMERA COLUMNA DEL ENCABEZADO
+ * -------------------------------------------------------
+ * Aplica estilos especificos a la primera columna
+ * del encabezado de la tabla.
+ */
+.table thead th:first-child {
+    color: white; 
+    background-color: #3c3c3c;
+    padding: 10px; 
+}
+
+/**
+ * CELDAS DEL CUERPO DE LA TABLA
+ * -------------------------------------------------------
+ * Define el espacio interno y separacion visual
+ * de cada registro mostrado en la tabla.
+ */
+.table tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/**
+ * EFECTO HOVER SOBRE FILAS
+ * -------------------------------------------------------
+ * Cambia el color de fondo de la fila cuando el
+ * usuario pasa el cursor sobre ella.
+ */
+.table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/**
+ * ULTIMA COLUMNA DEL CUERPO
+ * -------------------------------------------------------
+ * Centra el contenido de la ultima columna de la tabla.
+ */
+.table tbody td:last-child {
+    text-align: center;
+}
+
+/**
+ * CONFIGURACION DE ANCHO DE COLUMNAS
+ * -------------------------------------------------------
+ * Se establecen porcentajes especificos para cada
+ * columna de la tabla para mantener una distribucion
+ * adecuada de la informacion.
+ */
+.table thead th:nth-child(1),
+.table tbody td:nth-child(1) {
+    width: 22%;   
+}
+
+.table thead th:nth-child(2),
+.table tbody td:nth-child(2) {
+    width: 22%;   
+}
+
+.table thead th:nth-child(3),
+.table tbody td:nth-child(3) {
+    width: 18%;   
+}
+
+.table thead th:nth-child(4),
+.table tbody td:nth-child(4) {
+    width: 8%;   
+}
+
+.table thead th:nth-child(5),
+.table tbody td:nth-child(5) {
+    width: 10%;   
+}
+
+.table thead th:nth-child(6),
+.table tbody td:nth-child(6) {
+    width: 10%;  
+}
+
+.table thead th:nth-child(7),
+.table tbody td:nth-child(7) {
+    width: 10%;   
+}
+

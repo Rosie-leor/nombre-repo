@@ -1,0 +1,314 @@
+/**
+ * ===========================================================
+ * USUARIOS.CSS
+ * -----------------------------------------------------------
+ * Hoja de estilos utilizada para la gestion de usuarios
+ * dentro del sistema. Incluye estilos para formularios
+ * de registro, edicion, tablas de usuarios y botones
+ * de accion asociados.
+ * ===========================================================
+ */
+
+
+/**
+ * CONTENEDOR PRINCIPAL
+ * -----------------------------------------------------------
+ * Contenedor central donde se muestran los formularios
+ * y tablas relacionadas con la administracion de usuarios.
+ */
+.contenedor-personal {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/**
+ * TITULO PRINCIPAL DE LA VISTA
+ */
+.contenedor-personal h2 {
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+
+/**
+ * TARJETA DE FORMULARIO
+ * -----------------------------------------------------------
+ * Contenedor visual que agrupa los formularios
+ * para registro o edicion de usuarios.
+ */
+.tarjeta-formulario {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px #929292;
+    transition: all 0.2s ease-in-out;
+    text-align: left;
+}
+
+.tarjeta-formulario:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+
+/**
+ * TITULO DE CADA FORMULARIO
+ */
+.tarjeta-formulario h3 {
+    font-size: 19px;
+    color: #222;
+    margin-bottom: 25px;
+}
+
+
+/**
+ * GRUPO DE CAMPOS DE FORMULARIO
+ * -----------------------------------------------------------
+ * Contenedor utilizado para organizar etiquetas
+ * y campos de entrada.
+ */
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/**
+ * ETIQUETAS DE FORMULARIO
+ */
+.form-group label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+
+/**
+ * CAMPOS DE ENTRADA Y SELECT
+ * -----------------------------------------------------------
+ * Estilos para inputs y listas desplegables
+ * utilizados en los formularios.
+ */
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #ff9900;
+    outline: none;
+}
+
+
+/**
+ * BOTON PRINCIPAL DE FORMULARIO
+ * -----------------------------------------------------------
+ * Boton utilizado para ejecutar acciones como
+ * guardar o enviar informacion del formulario.
+ */
+.btn-formulario {
+    display: inline-block;
+    background-color: #929292;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-formulario:hover {
+    background-color: #ff9900;
+    transform: scale(1.03);
+}
+
+
+/**
+ * BOTON ELIMINAR
+ * -----------------------------------------------------------
+ * Boton utilizado para eliminar registros
+ * dentro de la tabla de usuarios.
+ */
+.btn-eliminar {
+    padding: 5px 12px;
+    background-color: #929292;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-eliminar:hover {
+    background-color: #ff0400;
+}
+
+
+/**
+ * TABLA DE USUARIOS
+ * -----------------------------------------------------------
+ * Tabla donde se listan los registros de usuarios
+ * almacenados en el sistema.
+ */
+.tabla-archivos {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+}
+
+
+/**
+ * CELDAS DE LA TABLA
+ */
+.tabla-archivos th, .tabla-archivos td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+
+/**
+ * ENCABEZADO DE TABLA
+ */
+.tabla-archivos thead {
+    background-color: #333; 
+    color: #fff;
+}
+
+
+/**
+ * FILAS DE TABLA
+ */
+.tabla-archivos tbody tr {
+    background-color: #fff; 
+    transition: background-color 0.2s;
+}
+
+.tabla-archivos tbody tr:nth-child(even) {
+    background-color: #f9f9f9; 
+}
+
+.tabla-archivos tbody tr:hover {
+    background-color: #f1f1f1; 
+}
+
+
+/**
+ * BOTONES DENTRO DE LA TABLA
+ * -----------------------------------------------------------
+ * Ajustes visuales para botones utilizados
+ * dentro de las filas de la tabla.
+ */
+.tabla-archivos .btn-formulario,
+.tabla-archivos .btn-eliminar {
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.tabla-archivos .btn-formulario {
+    background-color: #6c757d; 
+    color: #fff;
+}
+
+.tabla-archivos .btn-formulario:hover {
+    background-color: #ff9900;
+}
+
+.tabla-archivos .btn-eliminar {
+    background-color: #6c757d; 
+    color: #fff;
+}
+
+.tabla-archivos .btn-eliminar:hover {
+    background-color: #c9302c;
+}
+
+
+/**
+ * CONTENEDOR DE ACCIONES
+ * -----------------------------------------------------------
+ * Agrupa los botones de accion dentro de la tabla.
+ */
+.tabla-archivos td .acciones-tarjeta {
+    display: flex;
+    gap: 8px;
+}
+
+
+/**
+ * BOTONES GUARDAR Y CANCELAR
+ * -----------------------------------------------------------
+ * Botones utilizados en formularios de registro
+ * o edicion de usuarios.
+ */
+.btn-guardar, .btn-cancelar {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-guardar {
+    background-color: #929292; 
+    color: #fff;
+}
+
+.btn-guardar:hover {
+    background-color: #ff9900;
+    transform: scale(1.03);
+}
+
+
+/**
+ * BOTON CANCELAR
+ */
+.btn-cancelar {
+    background-color: #929292; 
+    color: #fff;
+}
+
+.btn-cancelar:hover {
+    background-color: #ff9900;
+    transform: scale(1.03);
+}
+
+
+/**
+ * CONTENEDOR DE BOTONES
+ * -----------------------------------------------------------
+ * Contenedor que organiza los botones de accion
+ * dentro de los formularios.
+ */
+.btn-container {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}

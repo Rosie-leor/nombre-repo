@@ -1,0 +1,282 @@
+/**
+ * ===========================================================
+ * MODAL-CANALIZACIONES.CSS
+ * -----------------------------------------------------------
+ * Hoja de estilos utilizada para los modales del sistema
+ * relacionados con las canalizaciones de alumnos.
+ * Define la estructura visual del modal, formularios,
+ * botones de accion, animaciones y comportamiento responsive.
+ * ===========================================================
+ */
+
+
+/**
+ * CONTENEDOR PRINCIPAL DEL MODAL
+ * -----------------------------------------------------------
+ * Fondo oscuro que cubre toda la pantalla cuando
+ * se muestra la ventana modal.
+ */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s;
+}
+
+
+/**
+ * CONTENIDO DEL MODAL
+ * -----------------------------------------------------------
+ * Tarjeta central donde se muestra el contenido
+ * principal del formulario de canalizacion.
+ */
+.modal-contenido {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: slideIn 0.3s;
+}
+
+
+/**
+ * ENCABEZADO DEL MODAL
+ * -----------------------------------------------------------
+ * Contenedor del titulo y boton de cierre.
+ */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #eaeaea;
+    background-color: #f8f9fa;
+    border-radius: 8px 8px 0 0;
+}
+
+
+/**
+ * TITULO DEL MODAL
+ */
+.modal-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+
+/**
+ * BOTON CERRAR
+ * -----------------------------------------------------------
+ * Icono utilizado para cerrar la ventana modal.
+ */
+.cerrar {
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.cerrar:hover {
+    color: #333;
+}
+
+
+/**
+ * CUERPO DEL MODAL
+ * -----------------------------------------------------------
+ * Area donde se muestran los campos del formulario.
+ */
+.modal-body {
+    padding: 25px;
+}
+
+
+/**
+ * GRUPO DE FORMULARIO
+ * -----------------------------------------------------------
+ * Contenedor de cada campo del formulario.
+ */
+.grupo-formulario {
+    margin-bottom: 20px;
+}
+
+
+/**
+ * ETIQUETAS DEL FORMULARIO
+ */
+.grupo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+
+/**
+ * CAMPOS DE ENTRADA
+ * -----------------------------------------------------------
+ * Estilos aplicados a inputs y selects del formulario.
+ */
+.grupo-formulario input,
+.grupo-formulario select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+
+/**
+ * CAMPOS SOLO LECTURA
+ */
+.grupo-formulario input:read-only {
+    background-color: #f5f5f5;
+    color: #666;
+}
+
+
+/**
+ * TEXTO DE AYUDA
+ */
+.grupo-formulario small {
+    display: block;
+    margin-top: 5px;
+    color: #777;
+    font-size: 12px;
+}
+
+
+/**
+ * ARCHIVO ACTUAL
+ * -----------------------------------------------------------
+ * Contenedor que muestra el archivo previamente cargado.
+ */
+.archivo-actual {
+    background-color: #f0f8ff;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border-left: 4px solid #4CAF50;
+}
+
+.archivo-actual label {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+
+/**
+ * ACCIONES DEL FORMULARIO
+ * -----------------------------------------------------------
+ * Contenedor donde se ubican los botones de guardar
+ * y cancelar dentro del modal.
+ */
+.acciones-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eaeaea;
+}
+
+
+/**
+ * BOTONES DEL FORMULARIO
+ */
+.btn-guardar, .btn-cancelar {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+
+/**
+ * BOTON GUARDAR
+ */
+.btn-guardar {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-guardar:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+
+/**
+ * BOTON CANCELAR
+ */
+.btn-cancelar {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-cancelar:hover {
+    background-color: #5a6268;
+    transform: translateY(-2px);
+}
+
+
+/**
+ * ANIMACION DE APARICION
+ * -----------------------------------------------------------
+ * Animacion de desvanecimiento utilizada
+ * cuando se muestra el modal.
+ */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+/**
+ * ANIMACION DE DESPLAZAMIENTO
+ * -----------------------------------------------------------
+ * Animacion utilizada para mostrar el contenido
+ * del modal con un ligero desplazamiento vertical.
+ */
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+/**
+ * RESPONSIVE
+ * -----------------------------------------------------------
+ * Ajustes para dispositivos moviles.
+ */
+@media (max-width: 768px) {
+    .modal-contenido {
+        width: 95%;
+        margin: 20px;
+    }
+    
+    .acciones-formulario {
+        flex-direction: column;
+    }
+    
+    .btn-guardar, .btn-cancelar {
+        width: 100%;
+    }
+}

@@ -1,0 +1,206 @@
+/**
+ * ESTILOS DE LA VISTA: DATOS ACADEMICOS DEL ALUMNO
+ * -------------------------------------------------------
+ * Hoja de estilos utilizada para la vista donde el alumno
+ * puede visualizar y editar su informacion academica.
+ * Incluye contenedor principal, tabla de datos, campos
+ * de entrada, botones de accion y estilos responsive.
+ */
+
+
+/**
+ * CONTENEDOR PRINCIPAL
+ * -------------------------------------------------------
+ * Define el contenedor central donde se muestra la
+ * informacion academica del alumno.
+ * Se utiliza para centrar el contenido y aplicar
+ * un estilo visual con fondo, sombra y bordes redondeados.
+ */
+.contenedor-academico {
+    max-width: 850px;                                
+    margin: 40px auto;                              
+    padding: 25px 35px;                           
+    background: #ffffff;                             
+    border-radius: 14px;                            
+    box-shadow: 0px 4px 14px rgba(0,0,0,0.12);     
+    font-family: 'Segoe UI', sans-serif;           
+}
+
+
+/**
+ * TITULO DE LA SECCION
+ * -------------------------------------------------------
+ * Estilo aplicado al encabezado principal de la vista
+ * de datos academicos del alumno.
+ */
+.titulo-seccion {
+    text-align: center;                             
+    font-size: 26px;                               
+    margin-bottom: 25px;                          
+    color: #3c3c3c;                                 
+    border-bottom: 2px solid #ff8e03;               
+    padding-bottom: 8px;                             
+}
+
+
+/**
+ * TABLA DE DATOS
+ * -------------------------------------------------------
+ * Tabla utilizada para mostrar la informacion
+ * academica del alumno dentro del sistema.
+ */
+.tabla-datos {
+    width: 100%;                                     
+    border-collapse: collapse;                      
+}
+
+
+/**
+ * CELDAS DE LA TABLA
+ * -------------------------------------------------------
+ * Define el espaciado y alineacion del contenido
+ * dentro de las celdas de la tabla.
+ */
+.tabla-datos td {
+    padding: 12px 8px;                              
+    vertical-align: middle;                        
+    font-size: 16px;                               
+}
+
+
+/**
+ * PRIMERA COLUMNA DE LA TABLA
+ * -------------------------------------------------------
+ * Estilo aplicado a la primera columna de la tabla,
+ * utilizada para mostrar las etiquetas de los campos
+ * de informacion academica.
+ */
+.tabla-datos td:first-child {
+    font-weight: bold;                             
+    color: #333;                                   
+    width: 35%;                                     
+}
+
+
+/**
+ * CAMPOS DE ENTRADA
+ * -------------------------------------------------------
+ * Estilos aplicados a los campos de tipo input
+ * utilizados dentro de la tabla de datos.
+ */
+.tabla-datos input {
+    width: 100%;                                     
+    padding: 10px 12px;                             
+    border: 1px solid #cccccc;                      
+    border-radius: 6px;                              
+    font-size: 15px;                                
+    background-color: #f5f5f5;                     
+}
+
+
+/**
+ * INPUTS DESHABILITADOS
+ * -------------------------------------------------------
+ * Estilo aplicado a los campos que solo se utilizan
+ * para visualizacion y no pueden ser modificados.
+ */
+.tabla-datos input:disabled {
+    background-color: #e9ecef;                       
+    color: #555;                                    
+}
+
+
+/**
+ * CONTENEDOR DE BOTONES
+ * -------------------------------------------------------
+ * Define la alineacion y separacion de los botones
+ * utilizados dentro de la vista.
+ */
+.botones {
+    text-align: center;                              
+    margin-top: 25px;                                
+}
+
+
+/**
+ * ESTILO GENERAL DE BOTONES
+ * -------------------------------------------------------
+ * Estilo base aplicado a todos los botones dentro
+ * del contenedor de acciones.
+ */
+.botones button {
+    padding: 10px 25px;                              
+    font-size: 16px;                                 
+    border: none;                                   
+    cursor: pointer;                                 
+    border-radius: 6px;                             
+    transition: 0.3s;                               
+}
+
+
+/**
+ * BOTON EDITAR
+ * -------------------------------------------------------
+ * Boton utilizado para habilitar la edicion de
+ * los datos academicos del alumno.
+ */
+#btnEditar {
+    background-color: #6c757d;                       
+    color: #ffffff;                                 
+    margin-left: 670px;                              
+}
+
+#btnEditar:hover {
+    background-color: #ff7b00;                       
+}
+
+
+/**
+ * BOTON GUARDAR
+ * -------------------------------------------------------
+ * Boton utilizado para guardar los cambios
+ * realizados en los datos academicos.
+ */
+#btnGuardar {
+    background-color: #6c757d;
+    color: #fff;
+    margin-left: 670px;
+}
+
+#btnGuardar:hover {
+    background-color: #ff7b00;
+}
+
+
+/**
+ * ESTILOS RESPONSIVE
+ * -------------------------------------------------------
+ * Adaptaciones visuales para pantallas pequenas
+ * como dispositivos moviles.
+ */
+@media (max-width: 600px) {
+
+    /**
+     * Ajuste del contenedor principal en moviles
+     */
+    .contenedor-academico {
+        padding: 20px;                               
+    }
+
+    /**
+     * Ajuste de celdas para visualizacion vertical
+     */
+    .tabla-datos td {
+        display: block;                              
+        width: 100%;                                 
+    }
+
+    /**
+     * Separacion adicional para etiquetas
+     * cuando la tabla se muestra en formato vertical
+     */
+    .tabla-datos td:first-child {
+        margin-top: 10px;                           
+        margin-bottom: 4px;                          
+    }
+}

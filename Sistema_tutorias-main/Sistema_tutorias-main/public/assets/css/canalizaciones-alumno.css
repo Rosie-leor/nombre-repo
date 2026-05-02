@@ -1,0 +1,117 @@
+/**
+ * ESTILOS DE LA VISTA
+ * -------------------------------------------------------
+ * Vista: canalizaciones del alumno
+ * Contiene los estilos para la tabla de canalizaciones,
+ * etiquetas de estatus y mensajes informativos.
+ */
+
+/**
+ * TABLA DE CANALIZACIONES
+ * -------------------------------------------------------
+ * Define la estructura visual de la tabla que muestra
+ * las canalizaciones registradas para el alumno.
+ */
+.canalizaciones-table {
+    width: 100%;                  
+    border-collapse: collapse;  
+    background-color: #fff;    
+}
+
+/**
+ * Encabezado de la tabla
+ * -------------------------------------------------------
+ * Aplica estilos a las celdas del encabezado de la tabla
+ * para mejorar la visibilidad de los titulos de columna.
+ */
+.canalizaciones-table thead th {
+    background-color: #333;       
+    font-weight: bold;          
+    color: #dcdcdc;              
+    padding: 12px 15px;          
+    border-bottom: 2px solid #dcdcdc; 
+}
+
+/**
+ * Celdas de contenido
+ * -------------------------------------------------------
+ * Define el espacio interno y separacion visual
+ * entre los registros de la tabla.
+ */
+.canalizaciones-table td {
+    padding: 12px 15px;           
+    border-bottom: 1px solid #dcdcdc; 
+}
+
+/**
+ * Efecto hover sobre fila
+ * -------------------------------------------------------
+ * Cambia el color de fondo cuando el usuario
+ * pasa el cursor sobre una fila de la tabla.
+ */
+.canalizaciones-table tr:hover {
+    background-color: #f5f5f5;    
+    transition: 0.2s;            
+}
+
+/**
+ * ETIQUETAS DE ESTATUS
+ * -------------------------------------------------------
+ * Estilo base utilizado para representar visualmente
+ * el estado de una canalizacion dentro del sistema.
+ */
+.estatus {
+    padding: 6px 14px;            
+    border-radius: 12px;          
+    font-weight: 600;          
+    font-size: 0.85em;           
+    display: inline-block;        
+    text-align: center;          
+    min-width: 90px;              
+}
+
+/**
+ * Estatus: canalizacion pendiente
+ * -------------------------------------------------------
+ * Se utiliza para indicar que la canalizacion
+ * aun no ha sido atendida.
+ */
+.pendiente {
+    background-color: #ff9800;  
+    color: #fff;                
+}
+
+/**
+ * Estatus: canalizacion en proceso
+ * -------------------------------------------------------
+ * Indica que la canalizacion esta siendo
+ * atendida o se encuentra en seguimiento.
+ */
+.en-proceso {
+    background-color: #ffeb3b;   
+    color: #000;                  
+}
+
+/**
+ * Estatus: canalizacion atendida
+ * -------------------------------------------------------
+ * Indica que la canalizacion ya fue resuelta.
+ */
+.atendida {
+    background-color: #4caf50;    
+    color: #fff;                
+}
+
+/**
+ * MENSAJE CUANDO NO HAY CANALIZACIONES
+ * -------------------------------------------------------
+ * Estilo aplicado cuando no existen registros
+ * de canalizaciones para mostrar al alumno.
+ */
+.sin-canalizaciones {
+    color: #333;
+    text-align: center;
+    font-size: 16px;
+    margin: 20px 0;
+    padding: 12px 0;
+}

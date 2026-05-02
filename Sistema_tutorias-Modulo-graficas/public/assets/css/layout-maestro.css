@@ -1,0 +1,240 @@
+/**
+ * ===========================================================
+ * LAYOUT MAESTRO
+ * -----------------------------------------------------------
+ * Hoja de estilos utilizada para la vista de maestro dentro
+ * del sistema de tutorias. Define la estructura visual del
+ * panel incluyendo menu lateral, encabezado del dashboard,
+ * contenido principal, secciones dinamicas y footer.
+ *
+ * Basado en la estructura del layout-alumno.
+ * ===========================================================
+ */
+
+
+/**
+ * MENU LATERAL
+ * -----------------------------------------------------------
+ * Contenedor fijo del menu vertical utilizado en el panel
+ * del maestro. Permite navegar entre las diferentes
+ * funcionalidades del sistema.
+ */
+.layout-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: #5c5c5c;
+  border-right: 1px solid #5c5c5c;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-left: 15px;
+  z-index: 1050;
+}
+
+
+/**
+ * TITULO PRINCIPAL DEL MENU
+ * -----------------------------------------------------------
+ * Texto principal mostrado en la parte superior del menu.
+ */
+.layout-menu .menu-titulo {
+  font-size: 1.8rem;        
+  font-weight: 600;
+  color: white;
+  font-family: inherit;
+  margin-left: 25px;        
+  text-align: left;         
+}
+
+
+/**
+ * SUBTITULO DEL MENU
+ * -----------------------------------------------------------
+ * Texto secundario mostrado debajo del titulo del menu.
+ */
+.menu-subtitulo {
+  font-size: 1.8rem;      
+  font-weight: 600;
+  color: white;
+  font-family: inherit;
+  margin-left: 35px;        
+  text-align: left;
+}
+
+
+/**
+ * ENLACES DE NAVEGACION DEL MENU
+ * -----------------------------------------------------------
+ * Define el estilo base de los enlaces dentro del menu
+ * lateral del panel maestro.
+ */
+.layout-menu .nav-link {
+  color: #fff !important;
+  transition: background 0.2s, color 0.2s;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  display: inline-block;
+  width: 190px;   
+  padding: 10px 8px; 
+  border-radius: 4px; 
+}
+
+
+/**
+ * EFECTO HOVER EN LOS ENLACES
+ * -----------------------------------------------------------
+ * Cambia el color del enlace cuando el usuario pasa
+ * el cursor sobre el elemento del menu.
+ */
+.layout-menu .nav-link:hover {
+  background-color: #ff8a00 !important;
+  color: #fff !important;
+}
+
+
+/**
+ * ENLACE ACTIVO
+ * -----------------------------------------------------------
+ * Estilo aplicado al enlace del menu que corresponde
+ * a la pagina actualmente activa.
+ */
+.layout-menu .nav-link.active {
+  background-color: #ff8a00 !important;
+  color: #fff !important;
+}
+
+
+/**
+ * CONTENIDO PRINCIPAL DEL PANEL
+ * -----------------------------------------------------------
+ * Area donde se carga el contenido dinamico del sistema
+ * despues de seleccionar una opcion del menu.
+ */
+.main-content {
+  margin-left: 220px;
+  padding: 30px;
+  background-color: #ffffff;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+
+/**
+ * ENCABEZADO DEL DASHBOARD
+ * -----------------------------------------------------------
+ * Contenedor que incluye el logo del sistema y el titulo
+ * principal de la vista.
+ */
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+
+/**
+ * LOGO DEL DASHBOARD
+ * -----------------------------------------------------------
+ * Imagen representativa del sistema mostrada en el header.
+ */
+.dashboard-header .logo-login {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+
+/**
+ * TITULO DEL DASHBOARD
+ * -----------------------------------------------------------
+ * Encabezado principal mostrado junto al logo del sistema.
+ */
+.dashboard-header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  color: #333;
+}
+
+
+/**
+ * SECCION DE CONTENIDO DINAMICO
+ * -----------------------------------------------------------
+ * Contenedor visual donde se cargan las vistas o modulos
+ * correspondientes a cada funcionalidad del sistema.
+ */
+.section-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 10px;
+}
+
+
+/**
+ * FOOTER DEL SISTEMA
+ * -----------------------------------------------------------
+ * Pie de pagina mostrado en el panel del maestro con
+ * informacion institucional o enlaces adicionales.
+ */
+.content-footer.footer {
+  background-color: #ffffff;
+  color: #333;
+  padding: 8px 30px;
+  font-size: 0.9rem;
+  margin-left: 220px;
+  width: calc(100% - 220px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  border-top: none;
+}
+
+
+/**
+ * ENLACES DEL FOOTER
+ * -----------------------------------------------------------
+ * Estilo aplicado a los enlaces mostrados en el pie
+ * de pagina del sistema.
+ */
+.footer-link {
+  color: #ff7f00;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+
+/**
+ * RESPONSIVE PARA FOOTER
+ * -----------------------------------------------------------
+ * Ajustes visuales aplicados cuando la pantalla es
+ * pequena o se visualiza en dispositivos moviles.
+ */
+@media (max-width: 768px) {
+  .content-footer.footer {
+    margin-left: 0;
+    width: 100%;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+    padding: 8px 15px;
+  }
+
+  .footer-right {
+    margin-top: 5px;
+  }
+}

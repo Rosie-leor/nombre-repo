@@ -1,0 +1,343 @@
+/**
+ * CSS CANALIZACIONES
+ * -------------------------------------------------------
+ * Hoja de estilos utilizada para las vistas relacionadas
+ * con canalizaciones dentro del sistema.
+ * Incluye estilos para listados, tablas, formularios
+ * de nueva canalizacion y modal de confirmacion.
+ */
+
+
+/**
+ * CONTENEDOR GENERAL DE LISTADOS
+ * -------------------------------------------------------
+ * Contenedor principal donde se muestran los listados
+ * de canalizaciones dentro de la vista.
+ */
+.canalizaciones-container {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/**
+ * TITULO DE LA SECCION DE CANALIZACIONES
+ * -------------------------------------------------------
+ * Define el estilo visual del encabezado principal
+ * de la vista de canalizaciones.
+ */
+.canalizaciones-title {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/**
+ * BOTON PARA AGREGAR NUEVA CANALIZACION
+ * -------------------------------------------------------
+ * Estilo del boton que permite crear una nueva
+ * canalizacion dentro del sistema.
+ */
+.btn-add-canalizacion {
+    background-color: #ff7f27;
+    border: none;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-add-canalizacion:hover {
+    background-color: #e86d1f;
+}
+
+/**
+ * TABLA DE CANALIZACIONES
+ * -------------------------------------------------------
+ * Estilos aplicados a la tabla donde se muestran
+ * las canalizaciones registradas.
+ */
+.canalizaciones-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.canalizaciones-table th {
+    background-color: #6c757d;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 12px;
+    border-bottom: 2px solid #5a6268;
+    text-align: center;
+}
+
+.canalizaciones-table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/**
+ * DOCUMENTO VACIO
+ * -------------------------------------------------------
+ * Estilo aplicado cuando no existen datos para mostrar
+ * dentro de la tabla o secciones del sistema.
+ */
+.text-muted {
+    color: #999;
+}
+
+
+/**
+ * ESTILOS DE FORMULARIO NUEVA CANALIZACION
+ * -------------------------------------------------------
+ * Seccion de estilos utilizada en la vista donde se
+ * registra una nueva canalizacion dentro del sistema.
+ */
+
+
+/**
+ * CONTENEDOR DEL FORMULARIO
+ * -------------------------------------------------------
+ * Define el contenedor principal del formulario
+ * de registro de canalizaciones.
+ */
+.canalizacion-form-container {
+    background: #fff;                       
+    padding: 25px;                          
+    border-radius: 12px;                     
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); 
+}
+
+/**
+ * TITULO DEL FORMULARIO
+ * -------------------------------------------------------
+ * Estilo aplicado al encabezado del formulario
+ * de nueva canalizacion.
+ */
+.canalizacion-form-title {
+    font-size: 1.6rem;      
+    font-weight: 600;      
+    margin-bottom: 20px;    
+    color: #333;          
+}
+
+/**
+ * LABELS DEL FORMULARIO
+ * -------------------------------------------------------
+ * Define el estilo visual de las etiquetas
+ * utilizadas dentro del formulario.
+ */
+.canalizacion-form label {
+    font-weight: 600;       
+    margin-bottom: 6px;     
+    display: block;         
+}
+
+/**
+ * CAMPOS DEL FORMULARIO
+ * -------------------------------------------------------
+ * Estilos aplicados a selectores y areas de texto
+ * dentro del formulario de canalizacion.
+ */
+.canalizacion-form select,
+.canalizacion-form textarea {
+    width: 100%;             
+    padding: 10px;           
+    border-radius: 6px;      
+    border: 1px solid #ccc;  
+    margin-bottom: 15px;     
+    transition: 0.2s;        
+}
+
+/**
+ * EFECTO FOCUS DE CAMPOS
+ * -------------------------------------------------------
+ * Cambia el estilo del borde cuando el usuario
+ * interactua con los campos del formulario.
+ */
+.canalizacion-form select:focus,
+.canalizacion-form textarea:focus {
+    border-color: #ff7f27;                   
+    box-shadow: 0 0 4px rgba(255, 127, 39, 0.4); 
+}
+
+/**
+ * BOTON GUARDAR
+ * -------------------------------------------------------
+ * Estilo aplicado al boton utilizado para
+ * registrar una nueva canalizacion.
+ */
+.btn-guardar {
+    background-color: #28a745;   
+    border: none;
+    padding: 10px 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    color: #fff;                
+    transition: 0.3s;
+}
+
+.btn-guardar:hover {
+    background: #218838;        
+}
+
+/**
+ * BOTON CANCELAR
+ * -------------------------------------------------------
+ * Estilo del boton utilizado para cancelar
+ * la operacion del formulario.
+ */
+.btn-cancelar {
+    background-color: #6c757d;  
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    color: #fff;                
+    margin-left: 5px;           
+    transition: 0.3s;
+}
+
+.btn-cancelar:hover {
+    background: #5a6268;        
+}
+
+/**
+ * LINKS DENTRO DEL FORMULARIO
+ * -------------------------------------------------------
+ * Estilo aplicado a enlaces utilizados dentro
+ * de la vista del formulario.
+ */
+.link-formulario {
+    text-decoration: underline;
+    color: #0d6efd;      
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.link-formulario:hover {
+    color: #0a58ca;      
+    text-decoration: underline;
+}
+
+/**
+ * CENTRADO DE COLUMNAS DE BOTONES
+ * -------------------------------------------------------
+ * Se utiliza para centrar botones dentro de
+ * celdas de tablas.
+ */
+.td-formulario {
+    text-align: center;
+}
+
+
+/**
+ * MODAL DE CONFIRMACION
+ * -------------------------------------------------------
+ * Estilos utilizados para mostrar una ventana
+ * modal de confirmacion antes de ejecutar
+ * ciertas acciones dentro del sistema.
+ */
+.modal-confirmacion {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-contenido {
+    background: #f2f2f2;
+    padding: 25px;
+    width: 380px;
+    border-radius: 10px;
+    text-align: center;
+    border-left: 6px solid #ff8800; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.modal-contenido h4 {
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.modal-botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn-cancelar {
+    background: #6c757d;
+    border: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-cancelar:hover {
+    background: #5a6268;
+}
+
+.btn-aceptar {
+    background: #ff8800;
+    border: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-aceptar:hover {
+    background: #e67e22;
+}
+
+/**
+ * BOTONES PRIMARIOS DE TABLAS Y LINKS GENERALES
+ * -------------------------------------------------------
+ * Define el estilo general de botones primarios
+ * utilizados en tablas o enlaces del sistema.
+ */
+.btn-primary {
+    background-color: #6c757d !important; 
+    border-color: #6c757d !important;
+    color: #fff !important;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #ff8800 !important; 
+    border-color: #ff8800 !important;
+}
+
+/**
+ * ENCABEZADOS DE TABLAS
+ * -------------------------------------------------------
+ * Estilos aplicados a encabezados de tablas
+ * utilizadas dentro del sistema.
+ */
+.table thead th {
+    background-color: #3c3c3c !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    text-align: center;
+    border-bottom: 2px solid #3c3c3c;
+}
+
+/**
+ * DESACTIVAR EFECTO HOVER EN TABLAS
+ * -------------------------------------------------------
+ * Evita que las filas de las tablas cambien de
+ * color cuando el cursor pasa sobre ellas.
+ */
+.table tbody tr:hover {
+    background-color: transparent !important;
+}

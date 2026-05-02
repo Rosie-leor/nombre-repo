@@ -1,0 +1,330 @@
+/**
+ * HOJA DE ESTILOS
+ * -------------------------------------------------------
+ * Estilos utilizados para la vista de datos personales
+ * del alumno dentro del sistema de tutorias.
+ * Define variables globales, contenedores principales,
+ * tarjetas de formulario, botones, listas de documentos
+ * y comportamiento responsive.
+ */
+
+:root{
+    --accent:#333;
+    --accent-dark:#333;
+    --bg:#f7f9fb;
+    --card:#ffffff;
+    --muted:#6b7280;
+    --success:#16a34a;
+    --danger:#dc2626;
+    --radius:10px;
+    --shadow: 0 6px 18px rgba(20,33,61,0.06);
+    --gap:18px;
+}
+
+
+
+/**
+ * REGLAS GENERALES
+ * -------------------------------------------------------
+ * Configuracion base para el modelo de caja y estilos
+ * generales del documento.
+ */
+*{box-sizing:border-box}
+
+body{
+    font-family:Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background:var(--bg);
+    color:#0b1320;
+    margin:0;
+    padding:0
+}
+
+
+/**
+ * CONTENEDOR PRINCIPAL
+ * -------------------------------------------------------
+ * Contenedor central donde se muestran los datos
+ * personales del alumno y los formularios asociados.
+ */
+.contenedor-personal{
+    max-width:980px;
+    margin:28px auto;
+    padding:22px;
+}
+
+
+/**
+ * TITULO GENERAL
+ * -------------------------------------------------------
+ * Estilo aplicado al encabezado principal de la vista.
+ */
+.contenedor-personal h2{
+    font-size:1.6rem;
+    margin-bottom:12px;
+    color:var(--accent-dark);
+}
+
+
+/**
+ * MENSAJE DE EXITO
+ * -------------------------------------------------------
+ * Estilo utilizado para mostrar mensajes de confirmacion
+ * cuando una accion se realiza correctamente.
+ */
+.mensaje-exito{
+    display:inline-block;
+    background:#e6f4ea;
+    color:var(--success);
+    padding:8px 12px;
+    border-radius:8px;
+    margin-bottom:14px;
+    font-weight:600;
+    box-shadow:var(--shadow);
+}
+
+
+/**
+ * TARJETA DEL FORMULARIO
+ * -------------------------------------------------------
+ * Contenedor visual tipo tarjeta utilizado para
+ * agrupar formularios y acciones relacionadas
+ * con los datos personales del alumno.
+ */
+.tarjeta-formulario{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:16px;
+    margin-bottom:var(--gap);
+    box-shadow:var(--shadow);
+    border:1px solid rgba(15,77,160,0.06);
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+
+/**
+ * TITULOS DENTRO DE TARJETAS
+ * -------------------------------------------------------
+ * Encabezados utilizados dentro de cada tarjeta
+ * de formulario.
+ */
+.tarjeta-formulario h3{
+    margin:0;
+    font-size:1.05rem;
+    color:#0b1320;
+}
+
+
+/**
+ * DESCRIPCION
+ * -------------------------------------------------------
+ * Texto descriptivo que acompana a los formularios
+ * o documentos dentro de la tarjeta.
+ */
+.tarjeta-formulario p{
+    margin:0;
+    color:var(--muted);
+    font-size:0.95rem;
+}
+
+
+/**
+ * AREA DE ACCIONES
+ * -------------------------------------------------------
+ * Contenedor donde se agrupan botones, enlaces
+ * y formularios de accion.
+ */
+.acciones-tarjeta{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+
+/**
+ * BOTON PRINCIPAL
+ * -------------------------------------------------------
+ * Estilo utilizado para botones principales del
+ * formulario o enlaces de accion.
+ */
+.btn-formulario{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 14px;
+    border-radius:8px;
+    background:linear-gradient(180deg,var(--accent),var(--accent-dark));
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    border:none;
+    cursor:pointer;
+    box-shadow: 0 6px 14px rgba(23,96,196,0.18);
+    transition:transform .14s ease, box-shadow .14s ease, opacity .12s ease;
+    font-size:0.95rem;
+}
+
+
+
+/**
+ * FORMULARIO DE SUBIDA
+ * -------------------------------------------------------
+ * Contenedor del formulario utilizado para enviar
+ * o registrar enlaces de documentos.
+ */
+.form-subir{
+    display:flex;
+    gap:8px;
+    align-items:center;
+}
+
+
+/**
+ * CAMPO DE URL
+ * -------------------------------------------------------
+ * Estilo aplicado al campo donde el alumno puede
+ * pegar o registrar un enlace de documento.
+ */
+.form-subir input[type="url"]{
+    padding:10px 12px;
+    border-radius:8px;
+    border:1px solid rgba(11,19,32,0.08);
+    background:#fafbfc;
+    min-width:260px;
+    outline:none;
+    font-size:0.95rem;
+}
+
+.form-subir input[type="url"]:focus{
+    box-shadow:0 6px 20px rgba(23,96,196,0.06);
+    border-color:var(--accent-dark);
+}
+
+
+/**
+ * LISTA DE DOCUMENTOS
+ * -------------------------------------------------------
+ * Lista donde se muestran los documentos o
+ * formularios enviados por el alumno.
+ */
+.lista-documentos{
+    list-style:none;
+    padding:0;
+    margin:12px 0 0 0;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+
+/**
+ * ITEM DE DOCUMENTO
+ * -------------------------------------------------------
+ * Contenedor individual para cada documento
+ * registrado dentro de la lista.
+ */
+.documento-item{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    padding:10px 12px;
+    background:linear-gradient(180deg,#ffffff,#fbfdff);
+    border-radius:8px;
+    border:1px solid rgba(11,19,32,0.04);
+}
+
+
+/**
+ * RUTA DEL DOCUMENTO
+ * -------------------------------------------------------
+ * Estilo aplicado al enlace que permite abrir
+ * el documento registrado.
+ */
+.documento-ruta a{
+    color:var(--accent-dark);
+    font-weight:600;
+    text-decoration:none;
+}
+
+.documento-ruta a:hover{
+    text-decoration:underline;
+}
+
+
+/**
+ * FECHA DE SUBIDA
+ * -------------------------------------------------------
+ * Texto que muestra la fecha en la que se
+ * registro el documento.
+ */
+.fecha-subida{
+    color:var(--muted);
+    font-size:0.85rem;
+    margin-left:8px;
+}
+
+
+/**
+ * BOTON ELIMINAR
+ * -------------------------------------------------------
+ * Boton utilizado para eliminar documentos
+ * registrados dentro del sistema.
+ */
+.btn-eliminar{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:8px 10px;
+    border-radius:8px;
+    background:transparent;
+    color:var(--danger);
+    border:1px solid rgba(220,38,38,0.08);
+    text-decoration:none;
+    font-weight:700;
+    font-size:0.9rem;
+}
+
+
+/**
+ * ESTILOS RESPONSIVE
+ * -------------------------------------------------------
+ * Ajustes visuales para pantallas pequenas
+ * como tablets y dispositivos moviles.
+ */
+@media (max-width:720px){
+
+    .contenedor-personal{
+        padding:16px;
+        margin:16px;
+    }
+
+    .acciones-tarjeta{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .form-subir input[type="url"]{
+        min-width:100%;
+    }
+
+    .documento-item{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+}
+
+
+/**
+ * EFECTO HOVER BOTON PRINCIPAL
+ * -------------------------------------------------------
+ * Animacion aplicada al pasar el cursor
+ * sobre el boton principal.
+ */
+.btn-formulario:hover {
+    background: linear-gradient(180deg, #ff9800, #e68900); 
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(255, 152, 0, 0.25);
+}

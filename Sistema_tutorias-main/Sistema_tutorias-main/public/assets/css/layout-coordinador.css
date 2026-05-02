@@ -1,0 +1,312 @@
+/**
+ * LAYOUT-COORDINADOR.CSS
+ * ------------------------------------------------------------
+ * Hoja de estilos utilizada para la interfaz del coordinador.
+ * Define la estructura del menu lateral, contenido principal,
+ * encabezado del dashboard, footer y lista de formularios
+ * dentro del sistema de tutorias.
+ */
+
+
+/**
+ * MENU LATERAL PRINCIPAL
+ * ------------------------------------------------------------
+ * Contenedor fijo del menu vertical del panel coordinador.
+ */
+.layout-menu {
+  width: 220px;              
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #5c5c5c; 
+  border-right: 1px solid #5c5c5c;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600; 
+  padding-left: 15px;
+}
+
+
+/**
+ * TITULO PRINCIPAL DEL MENU
+ */
+.layout-menu .menu-titulo {
+  font-size: 1.8rem;       
+  font-weight: 600;
+  color: white;
+  font-family: inherit;
+  margin-left: 25px;        
+  text-align: left;       
+}
+
+
+/**
+ * SUBTITULO DEL MENU
+ */
+.menu-subtitulo {
+  font-size: 1.8rem;        
+  font-weight: 600;
+  color: white;
+  font-family: inherit;
+  margin-left: 35px;         
+  text-align: left;
+}
+
+
+/**
+ * ENLACES DEL MENU DE NAVEGACION
+ * ------------------------------------------------------------
+ * Define el estilo base de los enlaces del menu lateral.
+ */
+.layout-menu .nav-link {
+  color: #fff !important;
+  transition: background 0.2s, color 0.2s;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600; 
+  display: inline-block;
+  width: 180px;  
+  padding: 10px 15px; 
+  border-radius: 4px; 
+}
+
+
+/**
+ * EFECTO HOVER DE LOS LINKS
+ */
+.layout-menu .nav-link:hover {
+  background-color: #ff7f00 !important;
+  color: #fff !important;
+}
+
+
+/**
+ * LINK ACTIVO DEL MENU
+ */
+.layout-menu .nav-link.active {
+  background-color: #ff7f00 !important;
+  color: #fff !important;
+}
+
+
+/**
+ * CONTENIDO PRINCIPAL DEL PANEL
+ * ------------------------------------------------------------
+ * Area donde se carga el contenido dinamico
+ * del sistema para el coordinador.
+ */
+.main-content {
+  margin-left: 220px;
+  padding: 30px;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+
+/**
+ * ENCABEZADO DEL DASHBOARD
+ * ------------------------------------------------------------
+ * Contenedor del logo y titulo principal.
+ */
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+
+/**
+ * LOGO DEL DASHBOARD
+ */
+.dashboard-header .logo-login {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+
+/**
+ * TITULO PRINCIPAL DEL DASHBOARD
+ */
+.dashboard-header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  color: #333;
+}
+
+
+/**
+ * MENSAJE DE BIENVENIDA
+ */
+.welcome-msg {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+
+/**
+ * TARJETA DE CONTENIDO
+ * ------------------------------------------------------------
+ * Contenedor visual para las secciones internas
+ * del sistema.
+ */
+.section-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+/**
+ * CONTENIDO PRINCIPAL AJUSTADO
+ * ------------------------------------------------------------
+ * Ajuste de espaciado inferior en el layout.
+ */
+.main-content {
+    margin-left: 220px;           
+    padding: 30px 30px 10px 30px; 
+    background-color: #ffffff;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+
+/**
+ * CONTENEDOR DE SECCION
+ */
+.section-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 10px; 
+}
+
+
+/**
+ * FOOTER DEL SISTEMA
+ * ------------------------------------------------------------
+ * Pie de pagina del panel del coordinador.
+ */
+.content-footer.footer {
+    background-color: #ffffff; 
+    color: #333;
+    padding: 8px 30px;          
+    font-size: 0.9rem;
+    
+    margin-left: 220px;         
+    width: calc(100% - 220px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+
+    border-top: none;          
+}
+
+
+/**
+ * ENLACES DEL FOOTER
+ */
+.footer-link {
+    color: #ff7f00; 
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+
+/**
+ * RESPONSIVE FOOTER
+ * ------------------------------------------------------------
+ * Ajustes visuales para dispositivos moviles.
+ */
+@media (max-width: 768px) {
+    .content-footer.footer {
+        margin-left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+        padding: 8px 15px;
+    }
+
+    .footer-right {
+        margin-top: 5px;
+    }
+
+}
+
+
+/**
+ * LISTA DE FORMULARIOS
+ * ------------------------------------------------------------
+ * Contenedor vertical para mostrar formularios
+ * disponibles dentro del sistema.
+ */
+.lista-formularios {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+/**
+ * ELEMENTO INDIVIDUAL DE FORMULARIO
+ * ------------------------------------------------------------
+ * Fila que contiene el nombre del archivo y
+ * el boton para visualizarlo.
+ */
+.form-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+
+/**
+ * NOMBRE DEL ARCHIVO DEL FORMULARIO
+ */
+.nombre-archivo {
+    font-weight: 500;
+}
+
+
+/**
+ * BOTON VER FORMULARIO
+ * ------------------------------------------------------------
+ * Boton que permite abrir o visualizar
+ * el archivo del formulario correspondiente.
+ */
+.form-item .btn-ver {
+    background-color: #929292;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+/**
+ * EFECTO HOVER BOTON VER
+ */
+.form-item .btn-ver:hover {
+    background-color: #ff9900;
+    transform: translateY(-1px);
+}

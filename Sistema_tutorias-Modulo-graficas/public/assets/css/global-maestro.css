@@ -1,0 +1,489 @@
+/**
+ * GLOBAL-MAESTRO.CSS
+ * ------------------------------------------------------------
+ * Hoja de estilos utilizada en la vista de maestro del sistema.
+ * Incluye estilos para modales, formularios, tablas de alumnos,
+ * botones de acciones, animaciones y elementos de interfaz
+ * utilizados en la seccion "Mis alumnos" y gestion de formularios.
+ */
+
+
+/**
+ * MODALES
+ * ------------------------------------------------------------
+ * Contenedor principal de ventanas modales utilizadas
+ * para mostrar formularios, confirmaciones y acciones
+ * dentro de la interfaz del sistema.
+ */
+.modal {
+
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s;
+}
+
+/**
+ * CONTENIDO DEL MODAL
+ * ------------------------------------------------------------
+ * Tarjeta interna que contiene el contenido del modal.
+ * Controla ancho, alto, scroll interno y animacion.
+ */
+.modal-contenido {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: slideIn 0.3s;
+}
+
+/**
+ * ENCABEZADO DEL MODAL
+ * ------------------------------------------------------------
+ * Seccion superior del modal que contiene titulo
+ * y boton de cierre.
+ */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #eaeaea;
+    background-color: #f8f9fa;
+    border-radius: 8px 8px 0 0;
+}
+
+/**
+ * TITULO DEL MODAL
+ */
+.modal-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+/**
+ * BOTON CERRAR MODAL
+ * ------------------------------------------------------------
+ * Icono utilizado para cerrar la ventana modal.
+ */
+.cerrar {
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.cerrar:hover {
+    color: #333;
+}
+
+/**
+ * CUERPO DEL MODAL
+ * ------------------------------------------------------------
+ * Contenedor donde se muestran formularios
+ * o contenido principal dentro del modal.
+ */
+.modal-body {
+    padding: 25px;
+}
+
+
+/**
+ * GRUPOS DE FORMULARIO
+ * ------------------------------------------------------------
+ * Contenedores de campos dentro de formularios.
+ * Incluye etiquetas, inputs y selects.
+ */
+.grupo-formulario {
+    margin-bottom: 20px;
+}
+
+/**
+ * ETIQUETAS DE FORMULARIO
+ */
+.grupo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+/**
+ * CAMPOS DE ENTRADA
+ */
+.grupo-formulario input,
+.grupo-formulario select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/**
+ * CAMPOS SOLO LECTURA
+ */
+.grupo-formulario input:read-only {
+    background-color: #f5f5f5;
+    color: #666;
+}
+
+/**
+ * TEXTO DE AYUDA
+ */
+.grupo-formulario small {
+    display: block;
+    margin-top: 5px;
+    color: #777;
+    font-size: 12px;
+}
+
+
+/**
+ * ARCHIVO ACTUAL
+ * ------------------------------------------------------------
+ * Contenedor utilizado para mostrar archivos
+ * previamente subidos o seleccionados por el usuario.
+ */
+.archivo-actual {
+    background-color: #f0f8ff;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border-left: 4px solid #4CAF50;
+}
+
+.archivo-actual label {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+
+/**
+ * ACCIONES DEL FORMULARIO
+ * ------------------------------------------------------------
+ * Contenedor de botones de guardar o cancelar.
+ */
+.acciones-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eaeaea;
+}
+
+/**
+ * BOTONES PRINCIPALES DE FORMULARIO
+ */
+.btn-guardar, .btn-cancelar {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+/**
+ * BOTON GUARDAR
+ */
+.btn-guardar {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-guardar:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+/**
+ * BOTON CANCELAR
+ */
+.btn-cancelar {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-cancelar:hover {
+    background-color: #5a6268;
+    transform: translateY(-2px);
+}
+
+
+/**
+ * ANIMACIONES
+ * ------------------------------------------------------------
+ * Animaciones utilizadas para transiciones
+ * de modales y elementos interactivos.
+ */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+/**
+ * TABLAS DE ALUMNOS
+ * ------------------------------------------------------------
+ * Estilos aplicados a la tabla responsive
+ * utilizada en la vista "Mis alumnos".
+ */
+.table .badge,
+.badge-secondary,
+.badge-info,
+.badge-warning,
+.badge-primary {
+    background: none !important;
+    color: #000 !important;
+    border: none !important;
+    padding: 0 !important;
+    font-weight: normal !important;
+}
+
+.table .badge {
+    font-size: inherit !important;
+}
+
+/**
+ * TITULOS DE TARJETAS
+ */
+.card-header h4 {
+    color: #000 !important;
+}
+
+
+/**
+ * BOTON PRINCIPAL DE ACCION
+ */
+.btn.btn-primary {
+    background-color: #6c757d !important;
+    border-color: #6c757d !important;
+    color: #fff !important;
+    padding: 6px 15px !important;
+    font-size: 16px !important;
+    border-radius: 6px !important;
+    transition: background-color .3s ease, border-color .3s ease;
+}
+
+.btn.btn-primary:hover {
+    background-color: #ff7b00 !important;
+    border-color: #ff7b00 !important;
+}
+
+.btn.btn-primary:active,
+.btn.btn-primary:focus {
+    background-color: #ff7b00 !important;
+    border-color: #ff7b00 !important;
+    box-shadow: none !important;
+}
+
+
+/**
+ * CONTENEDOR DE TABLA
+ */
+.table-responsive {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/**
+ * TABLA GENERAL
+ */
+table.table {
+    width: 100%;
+    border-collapse: collapse !important;
+    font-size: 15px;
+}
+
+/**
+ * ENCABEZADOS DE TABLA
+ */
+table.table thead th {
+    background-color: #3a3a3a !important;
+    color: white !important;
+    padding: 12px;
+    text-align: left;
+    border-bottom: 2px solid #dcdcdc !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+}
+
+/**
+ * FILAS DE TABLA
+ */
+table.table tbody tr {
+    background: #f7f7f7;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+table.table tbody tr:hover {
+    background: #e3e3e3;
+    transform: scale(1.01);
+}
+
+/**
+ * CELDAS DE TABLA
+ */
+table.table tbody td {
+    padding: 14px 12px;
+    vertical-align: middle;
+    border-bottom: 1px solid #dcdcdc !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+}
+
+
+/**
+ * BOTON DE CANALIZACION
+ */
+.table .btn-info {
+    background: #6c757d !important;
+    border-color: #6c757d !important;
+    color: white !important;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+
+.table .btn-info:hover {
+    background: #50565c !important;
+}
+
+
+/**
+ * BOTONES AUXILIARES DE TABLA
+ */
+.btn-formato {
+    background-color: #6c757d;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 6px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-subir,
+.btn-ver {
+    background-color: #66707a;
+    color: #fff;              
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;  
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    text-decoration: none;    
+    display: inline-block; 
+}
+
+.btn-formato:hover,
+.btn-subir:hover,
+.btn-ver:hover {
+    background-color: #ff8c42; 
+}
+
+
+/**
+ * AJUSTES TABLA ASESORIAS
+ */
+#tablaAsesorias tbody tr {
+    background-color: #ffffff !important; 
+}
+
+#tablaAsesorias tbody tr:hover {
+    background-color: #f5f5f5 !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    --bs-table-accent-bg: transparent !important;
+}
+
+#tablaAsesorias td span.bg-secondary,
+#tablaAsesorias td span.bg-info,
+#tablaAsesorias td span.bg-warning {
+    background: none !important;
+    color: #000 !important;
+    padding: 0 !important;
+    font-weight: normal !important;
+}
+
+
+/**
+ * BADGE PRINCIPAL
+ */
+.badge.bg-primary {
+    background-color: #f57c00 !important;  
+    color: #fff !important;
+    padding: 6px 14px !important;          
+    font-size: 0.90rem !important;
+    border-radius: 8px !important;         
+}
+
+
+/**
+ * BOTON ABRIR FORMULARIO
+ */
+#btnAbrirFormulario {
+    background-color: #808080; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+#btnAbrirFormulario:hover {
+    background-color: #FFA500;
+}
+
+
+/**
+ * BOTON GUARDAR (VARIANTE)
+ */
+.btn-guardar {
+    background-color: #808080; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-guardar:hover {
+    background-color: #FFA500; 
+}

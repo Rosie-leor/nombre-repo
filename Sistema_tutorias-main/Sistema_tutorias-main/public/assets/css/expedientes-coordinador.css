@@ -1,0 +1,184 @@
+/**
+ * HOJA DE ESTILOS
+ * -------------------------------------------------------
+ * Estilos para la vista de expediente del coordinador.
+ * Incluye diseno general de la pagina, formulario de
+ * filtros, tabla de expedientes y botones de acciones.
+ */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/**
+ * TITULO PRINCIPAL
+ * -------------------------------------------------------
+ * Estilo aplicado al encabezado principal de la vista
+ * donde se muestra el listado de expedientes.
+ */
+h2 {
+    text-align: center;
+    color: #3c3c3c;
+    margin-top: 20px;
+}
+
+/**
+ * FORMULARIO DE FILTROS
+ * -------------------------------------------------------
+ * Contenedor del formulario que permite filtrar
+ * los expedientes por diferentes criterios.
+ */
+.form-filtros {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px auto;  
+}
+
+/**
+ * CAMPOS DEL FORMULARIO
+ * -------------------------------------------------------
+ * Estilo para los elementos select y botones
+ * utilizados dentro del formulario de filtros.
+ */
+.form-filtros select, .form-filtros button {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/**
+ * BOTON DEL FORMULARIO
+ * -------------------------------------------------------
+ * Boton utilizado para ejecutar la busqueda
+ * de expedientes segun los filtros seleccionados.
+ */
+.form-filtros button {
+    background-color: #929292;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/**
+ * EFECTO HOVER DEL BOTON DE FILTRO
+ * -------------------------------------------------------
+ * Cambia el color del boton cuando el usuario
+ * pasa el cursor sobre el.
+ */
+.form-filtros button:hover {
+    background-color: #ff9900;
+}
+
+/**
+ * TABLA DE EXPEDIENTES
+ * -------------------------------------------------------
+ * Tabla principal donde se muestran los datos
+ * de los alumnos y sus expedientes academicos.
+ */
+.tabla-expedientes {
+    width: 90%;
+    margin: 0 auto 30px;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/**
+ * CELDAS DE LA TABLA
+ * -------------------------------------------------------
+ * Estilos generales para las celdas y encabezados
+ * de la tabla de expedientes.
+ */
+.tabla-expedientes th, .tabla-expedientes td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+/**
+ * ENCABEZADO DE TABLA
+ * -------------------------------------------------------
+ * Estilo visual para los encabezados de columna
+ * dentro de la tabla de expedientes.
+ */
+.tabla-expedientes th {
+    background-color: #414141;
+    color: white;
+}
+
+/**
+ * BOTON VER
+ * -------------------------------------------------------
+ * Boton utilizado para acceder al detalle
+ * del expediente de un alumno.
+ */
+.btn-ver {
+    background-color: #929292; 
+    color: #ffffff; 
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+    margin-right: 5px; 
+}
+
+/**
+ * EFECTO HOVER DEL BOTON VER
+ * -------------------------------------------------------
+ * Cambia el color y genera un ligero movimiento
+ * cuando el usuario pasa el cursor sobre el boton.
+ */
+.btn-ver:hover {
+    background-color: #ff9900;
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+/**
+ * OPCION DESHABILITADA EN SELECT
+ * -------------------------------------------------------
+ * Resalta visualmente las opciones deshabilitadas
+ * dentro de los elementos select del formulario.
+ */
+select option[disabled] {
+    color: #FF6600;
+    font-weight: bold;
+}
+
+/**
+ * BOTON NARANJA
+ * -------------------------------------------------------
+ * Boton alternativo utilizado para acciones
+ * importantes dentro de la vista.
+ */
+.btn-naranja {
+    background-color: #ff9900;  /* Naranja base */
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/**
+ * EFECTO HOVER BOTON NARANJA
+ * -------------------------------------------------------
+ * Cambia ligeramente el color del boton
+ * cuando el cursor pasa sobre el.
+ */
+.btn-naranja:hover {
+    background-color: #e88c01; /* Naranja más claro al pasar mouse */
+    transform: translateY(-2px);
+}

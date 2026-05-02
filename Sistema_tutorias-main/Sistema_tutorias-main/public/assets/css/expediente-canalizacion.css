@@ -1,0 +1,116 @@
+/**
+ * HOJA DE ESTILOS
+ * -------------------------------------------------------
+ * Estilos para la vista de expediente de canalizaciones.
+ * Define el diseno del contenedor principal, lista de
+ * canalizaciones, filas tipo tabla y estados visuales.
+ */
+
+
+/**
+ * CONTENEDOR GENERAL
+ * -------------------------------------------------------
+ * Contenedor principal donde se muestran las
+ * canalizaciones del alumno. Define ancho maximo,
+ * centrado, fondo y estilo visual de tarjeta.
+ */
+.contenedor-canalizaciones {
+    max-width: 800px; /* ancho máximo */
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f8f9fa; /* fondo muy claro */
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+
+/**
+ * TITULO DE LA SECCION
+ * -------------------------------------------------------
+ * Estilo aplicado al encabezado de la vista donde
+ * se presenta el listado de canalizaciones.
+ */
+.contenedor-canalizaciones h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #343a40;
+}
+
+
+/**
+ * LISTA DE CANALIZACIONES
+ * -------------------------------------------------------
+ * Configuracion base para la lista que representa
+ * el listado de canalizaciones en formato tipo tabla.
+ */
+.contenedor-canalizaciones ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+/**
+ * FILAS DE CANALIZACION
+ * -------------------------------------------------------
+ * Cada elemento de la lista representa una fila
+ * con informacion de una canalizacion.
+ */
+.contenedor-canalizaciones li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 15px;
+    border-bottom: 1px solid #6c757d; /* línea horizontal gris oscuro */
+    background-color: #e9ecef; /* gris muy suave de fondo */
+    color: #212529;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+}
+
+
+/**
+ * FILAS ALTERNADAS
+ * -------------------------------------------------------
+ * Aplica un tono diferente de fondo para mejorar
+ * la lectura visual entre filas consecutivas.
+ */
+.contenedor-canalizaciones li:nth-child(even) {
+    background-color: #dee2e6;
+}
+
+
+/**
+ * EFECTO HOVER
+ * -------------------------------------------------------
+ * Cambia el color de fondo al pasar el cursor
+ * sobre una fila para mejorar la interaccion visual.
+ */
+.contenedor-canalizaciones li:hover {
+    background-color: #ced4da;
+    cursor: default;
+}
+
+
+/**
+ * ETIQUETAS DE INFORMACION
+ * -------------------------------------------------------
+ * Estilo aplicado a las etiquetas resaltadas
+ * dentro de cada fila de canalizacion.
+ */
+.contenedor-canalizaciones li strong {
+    color: #495057;
+}
+
+
+/**
+ * MENSAJE DE ALERTA
+ * -------------------------------------------------------
+ * Estilo para mostrar mensajes cuando no existen
+ * canalizaciones registradas u otro aviso importante.
+ */
+.contenedor-canalizaciones .alert {
+    max-width: 600px;
+    margin: 30px auto;
+    font-size: 1rem;
+}

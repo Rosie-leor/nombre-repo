@@ -1,0 +1,244 @@
+/**
+ * HOJA DE ESTILOS
+ * -------------------------------------------------------
+ * Archivo de estilos para formularios del sistema.
+ * Define el diseno general de formularios, tarjetas,
+ * campos de entrada, botones y comportamiento responsive.
+ */
+
+
+/**
+ * FORMULARIO GENERAL
+ * -------------------------------------------------------
+ * Configura el ancho maximo, margen centrado y
+ * tipografia utilizada en los formularios del sistema.
+ */
+form {
+    max-width: 900px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/**
+ * TARJETAS POR SECCION
+ * -------------------------------------------------------
+ * Define el estilo visual de las tarjetas utilizadas
+ * para agrupar campos dentro del formulario.
+ */
+.card {
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+/**
+ * EFECTO HOVER TARJETA
+ * -------------------------------------------------------
+ * Aplica una animacion ligera al pasar el cursor
+ * sobre la tarjeta para mejorar la interaccion visual.
+ */
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+
+/**
+ * CABECERA DE SECCION
+ * -------------------------------------------------------
+ * Estilo del encabezado de cada tarjeta dentro
+ * del formulario.
+ */
+.card-header {
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-bottom: 1px solid #ccc;
+    padding: 12px 20px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+
+/**
+ * COLOR SECCION PRIMARIA
+ * -------------------------------------------------------
+ * Cabecera con estilo principal utilizada para
+ * secciones importantes del formulario.
+ */
+.card-header.bg-primary {
+    background-color: #007bff !important;
+    color: #fff !important;
+}
+
+
+/**
+ * COLOR SECCION EXITO
+ * -------------------------------------------------------
+ * Cabecera utilizada para indicar secciones
+ * relacionadas con informacion positiva o completada.
+ */
+.card-header.bg-success {
+    background-color: #28a745 !important;
+    color: #fff !important;
+}
+
+
+/**
+ * COLOR SECCION ADVERTENCIA
+ * -------------------------------------------------------
+ * Cabecera utilizada para secciones que requieren
+ * atencion o informacion importante.
+ */
+.card-header.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529 !important;
+}
+
+
+/**
+ * CUERPO DE TARJETA
+ * -------------------------------------------------------
+ * Contenedor donde se ubican los campos del formulario.
+ */
+.card-body {
+    padding: 20px;
+}
+
+
+/**
+ * ESPACIADO DE CAMPOS
+ * -------------------------------------------------------
+ * Define la separacion inferior entre campos
+ * del formulario.
+ */
+.mb-3 {
+    margin-bottom: 18px !important;
+}
+
+
+/**
+ * ETIQUETAS DE CAMPOS
+ * -------------------------------------------------------
+ * Estilo aplicado a las etiquetas que describen
+ * cada campo del formulario.
+ */
+label {
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 6px;
+    display: block;
+}
+
+
+/**
+ * CAMPOS DE FORMULARIO
+ * -------------------------------------------------------
+ * Estilos para inputs, selects y areas de texto.
+ */
+input.form-control,
+select.form-select,
+textarea.form-control {
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    font-size: 1rem;
+    width: 100%;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+
+/**
+ * ESTADO FOCUS DE CAMPOS
+ * -------------------------------------------------------
+ * Se aplica cuando el usuario interactua
+ * con un campo del formulario.
+ */
+input.form-control:focus,
+select.form-select:focus,
+textarea.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+
+/**
+ * RADIO Y CHECKBOX
+ * -------------------------------------------------------
+ * Ajuste de alineacion para controles
+ * tipo radio y checkbox.
+ */
+.form-check-input {
+    margin-top: 0.3rem;
+}
+
+
+/**
+ * BOTONES GENERALES
+ * -------------------------------------------------------
+ * Estilos base para botones y enlaces
+ * utilizados dentro de formularios.
+ */
+button.btn,
+a.btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+
+/**
+ * HOVER BOTON PRIMARIO
+ * -------------------------------------------------------
+ * Cambia el color y aplica un pequeno
+ * movimiento al pasar el cursor.
+ */
+button.btn-primary:hover {
+    background-color: #0069d9;
+    transform: translateY(-1px);
+}
+
+
+/**
+ * HOVER BOTON SECUNDARIO
+ * -------------------------------------------------------
+ * Efecto visual al interactuar con
+ * botones secundarios.
+ */
+button.btn-secondary:hover,
+a.btn-secondary:hover {
+    background-color: #5a6268;
+    transform: translateY(-1px);
+}
+
+
+/**
+ * CONTENEDOR DE BOTONES
+ * -------------------------------------------------------
+ * Espacio superior para separar
+ * el grupo de botones del formulario.
+ */
+.d-flex.justify-content-end {
+    margin-top: 15px;
+}
+
+
+/**
+ * DISENO RESPONSIVE
+ * -------------------------------------------------------
+ * Ajustes para mejorar la visualizacion
+ * del formulario en dispositivos moviles.
+ */
+@media (max-width: 768px) {
+    form {
+        padding: 10px;
+    }
+    .card-header {
+        font-size: 1.1rem;
+    }
+}

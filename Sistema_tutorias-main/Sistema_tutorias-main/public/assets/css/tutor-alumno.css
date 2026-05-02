@@ -1,0 +1,253 @@
+/**
+ * ===========================================================
+ * TUTOR-ALUMNO.CSS
+ * -----------------------------------------------------------
+ * Hoja de estilos utilizada en la vista donde el alumno
+ * puede visualizar la informacion de su tutor academico.
+ * Incluye estilos para contenedores, tarjeta de tutor,
+ * avatar, informacion de contacto y modal de envio de correo.
+ * ===========================================================
+ */
+
+
+/**
+ * ESTILOS GENERALES DEL BODY
+ * -----------------------------------------------------------
+ * Configuracion basica del documento y fondo general.
+ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI';
+    background: #f4f4f4;  
+}
+
+
+/**
+ * CONTENEDOR PRINCIPAL
+ * -----------------------------------------------------------
+ * Area central donde se muestra la tarjeta del tutor.
+ */
+.contenedor {
+    width: 80%;         
+    margin: 30px auto;   
+}
+
+
+/**
+ * HEADER Y LOGO
+ * -----------------------------------------------------------
+ * Seccion opcional para mostrar encabezado y logotipo
+ * institucional en la vista del tutor.
+ */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    width: 85px;
+}
+
+
+/**
+ * TARJETA DEL TUTOR
+ * -----------------------------------------------------------
+ * Contenedor principal que muestra la informacion
+ * del tutor academico.
+ */
+.tarjeta {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+
+/**
+ * FOTO O AVATAR DEL TUTOR
+ * -----------------------------------------------------------
+ * Contenedor circular donde se muestra la fotografia
+ * del tutor academico.
+ */
+.tutor-foto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;     
+    overflow: hidden;
+    background-color: #dbeafe; 
+    margin: 0 auto;          
+}
+
+.tutor-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    background: #dde8ff;
+    border-radius: 50%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+
+/**
+ * NOMBRE Y DESCRIPCION DEL TUTOR
+ * -----------------------------------------------------------
+ * Informacion basica del tutor academico.
+ */
+.nombre-tutor {
+    margin: 10px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.descripcion {
+    font-size: 14px;
+    color: gray;
+}
+
+
+/**
+ * INFORMACION DE CONTACTO
+ * -----------------------------------------------------------
+ * Contenedor para mostrar datos de contacto del tutor.
+ */
+.info {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+/**
+ * FILA DE INFORMACION
+ * -----------------------------------------------------------
+ * Elemento utilizado para mostrar iconos y datos
+ * como telefono o correo.
+ */
+.fila {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 10px;                
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+
+/**
+ * BOTON DE ENVIO DE CORREO
+ * -----------------------------------------------------------
+ * Boton utilizado para iniciar contacto con el tutor.
+ */
+.btn-correo {
+    background-color: #3c3c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-correo:hover {
+    background-color: #ff7b00;
+}
+
+
+/**
+ * MODAL DE OPCIONES DE ENVIO DE CORREO
+ * -----------------------------------------------------------
+ * Ventana modal utilizada para seleccionar el metodo
+ * de envio de correo al tutor.
+ */
+.modal {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); 
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+
+/**
+ * CONTENIDO DEL MODAL
+ * -----------------------------------------------------------
+ * Tarjeta central que contiene las opciones disponibles.
+ */
+.modal-contenido {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+
+/**
+ * ANIMACION DE APARICION DEL MODAL
+ * -----------------------------------------------------------
+ * Animacion de escala y opacidad al mostrar el modal.
+ */
+@keyframes fadeIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to   { transform: scale(1); opacity: 1; }
+}
+
+
+/**
+ * BOTONES DE OPCION
+ * -----------------------------------------------------------
+ * Botones que permiten seleccionar la opcion
+ * para enviar correo al tutor.
+ */
+.opcion {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 7px;
+    background: #ff7b00;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.opcion:hover {
+    background: #d46700;
+}
+
+
+/**
+ * BOTON CERRAR MODAL
+ * -----------------------------------------------------------
+ * Boton utilizado para cerrar la ventana modal.
+ */
+.cerrar {
+    margin-top: 10px;
+    background: #777;
+    color: white;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}

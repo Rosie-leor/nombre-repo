@@ -1,0 +1,160 @@
+/**
+ * ===========================================================
+ * LOGIN.CSS
+ * -----------------------------------------------------------
+ * Hoja de estilos utilizada para la interfaz de autenticacion
+ * del sistema de tutorias. Define la apariencia de los campos
+ * de entrada, botones, enlaces y contenedores visuales del
+ * formulario de inicio de sesion.
+ * ===========================================================
+ */
+
+
+/**
+ * CAMPOS DE FORMULARIO
+ * -----------------------------------------------------------
+ * Estilo base aplicado a inputs y selects utilizados dentro
+ * del formulario de inicio de sesion.
+ */
+.form-control, 
+.form-select {
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+
+/**
+ * EFECTO FOCUS EN CAMPOS
+ * -----------------------------------------------------------
+ * Cambia la apariencia del campo cuando el usuario hace
+ * clic o navega sobre el elemento del formulario.
+ */
+.form-control:focus, 
+.form-select:focus {
+  border-color: #999;
+  box-shadow: 0 0 5px rgba(153, 153, 153, 0.6);
+  background-color: #fff;
+}
+
+
+/**
+ * BOTON PRINCIPAL
+ * -----------------------------------------------------------
+ * Estilo aplicado al boton principal utilizado para iniciar
+ * sesion dentro del sistema.
+ */
+.btn-primary {
+  background-color: #ff9900; 
+  border-color: #ff9900;
+  transition: all 0.3s ease;
+}
+
+
+/**
+ * EFECTO HOVER Y FOCUS EN BOTON
+ * -----------------------------------------------------------
+ * Modifica el color del boton cuando el usuario interactua
+ * con el elemento.
+ */
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #cc6600; 
+  border-color: #ff9900;
+}
+
+
+/**
+ * CHECKBOX DEL FORMULARIO
+ * -----------------------------------------------------------
+ * Estilo aplicado al checkbox utilizado en el formulario
+ * de inicio de sesion.
+ */
+.form-check-input {
+  border: 2px solid #ff9900;
+  cursor: pointer;
+}
+
+
+/**
+ * ESTADO ACTIVO DEL CHECKBOX
+ * -----------------------------------------------------------
+ * Define el color del checkbox cuando se encuentra marcado.
+ */
+.form-check-input:checked {
+  background-color: #ff9900;
+  border-color: #ff9900;
+}
+
+
+/**
+ * EFECTO FOCUS EN CHECKBOX
+ * -----------------------------------------------------------
+ * Resalta visualmente el checkbox cuando recibe foco.
+ */
+.form-check-input:focus {
+  box-shadow: 0 0 5px rgba(255, 122, 0, 0.5);
+}
+
+
+/**
+ * TARJETA DEL LOGIN
+ * -----------------------------------------------------------
+ * Contenedor principal que encapsula el formulario
+ * de inicio de sesion dentro de la interfaz.
+ */
+.login-card {
+  border-radius: 12px;
+  background-color: #fff;
+}
+
+
+/**
+ * TITULO DEL LOGIN
+ * -----------------------------------------------------------
+ * Estilo aplicado al encabezado principal del formulario
+ * de autenticacion.
+ */
+.titulo-login {
+  font-weight: bold;
+  color: #333;
+}
+
+
+/**
+ * LOGO DEL SISTEMA
+ * -----------------------------------------------------------
+ * Imagen del sistema mostrada dentro del formulario
+ * de inicio de sesion.
+ */
+.logo-login {
+  margin-top: 5px;
+}
+
+
+/**
+ * ENLACES GENERALES
+ * -----------------------------------------------------------
+ * Estilo base aplicado a los enlaces dentro de la
+ * interfaz de autenticacion.
+ */
+a {
+  color: #ff9900;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+
+/**
+ * EFECTO HOVER EN ENLACES
+ * -----------------------------------------------------------
+ * Cambia la apariencia de los enlaces cuando el usuario
+ * pasa el cursor sobre ellos.
+ */
+a:hover,
+a:focus {
+  color: #ff9900; 
+  text-decoration: underline;
+}

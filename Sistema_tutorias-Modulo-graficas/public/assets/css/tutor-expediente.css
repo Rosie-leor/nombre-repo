@@ -1,0 +1,462 @@
+/**
+ * ===========================================================
+ * TUTOR-EXPEDIENTE.CSS
+ * -----------------------------------------------------------
+ * Hoja de estilos utilizada en la vista del expediente
+ * academico del alumno dentro del modulo de tutorias.
+ * Incluye estilos para layout lateral, encabezado,
+ * filtros, tabla de expediente, acciones y footer.
+ * ===========================================================
+ */
+
+
+/**
+ * CONFIGURACION GENERAL DEL DOCUMENTO
+ * -----------------------------------------------------------
+ * Define altura completa de la pagina y tipografia base.
+ */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/**
+ * MENU LATERAL
+ * -----------------------------------------------------------
+ * Barra de navegacion lateral utilizada en el panel
+ * del tutor para acceder a las diferentes secciones.
+ */
+.layout-menu {
+    position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: #5c5c5c;
+  border-right: 1px solid #5c5c5c;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-left: 15px;
+  z-index: 1050;
+}
+
+/* Personalización del scrollbar para navegadores Webkit (Chrome, Safari, Edge) */
+.layout-menu.menu-vertical::-webkit-scrollbar {
+    width: 6px; /* Scrollbar más delgado y sutil */
+}
+
+.layout-menu.menu-vertical::-webkit-scrollbar-track {
+    background: transparent; /* Fondo transparente para no alterar el bg-menu-theme */
+}
+
+.layout-menu.menu-vertical::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2); /* Color gris semitransparente */
+    border-radius: 10px; /* Bordes redondeados */
+}
+
+.layout-menu.menu-vertical::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.4); /* Un poco más oscuro al pasar el mouse */
+}
+
+/* Personalización para Firefox */
+.layout-menu.menu-vertical {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+
+
+/**
+ * TITULO PRINCIPAL DEL MENU
+ */
+.layout-menu .menu-titulo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: white;
+    margin-left: 25px;
+}
+
+
+/**
+ * SUBTITULO DEL MENU
+ */
+.menu-subtitulo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: white;
+    margin-left: 35px;
+}
+
+
+/**
+ * ENLACES DE NAVEGACION DEL MENU
+ * -----------------------------------------------------------
+ * Estilos para los enlaces de navegacion dentro
+ * del menu lateral del sistema.
+ */
+.layout-menu .nav-link {
+    color: #fff !important;
+    font-weight: 600;
+    width: 180px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.layout-menu .nav-link:hover,
+.layout-menu .nav-link.active {
+    background-color: #ff7f00 !important;
+    color: white !important;
+}
+
+
+/**
+ * CONTENIDO PRINCIPAL
+ * -----------------------------------------------------------
+ * Area donde se muestran las diferentes vistas
+ * del sistema dentro del panel del tutor.
+ */
+.main-content {
+    margin-left: 220px;
+    padding: 30px;
+    background-color: #ffffff;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+
+/**
+ * CONTENEDOR DE SECCION
+ * -----------------------------------------------------------
+ * Caja blanca que envuelve el contenido de cada vista.
+ */
+.section-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+
+/**
+ * ENCABEZADO DEL DASHBOARD
+ * -----------------------------------------------------------
+ * Seccion superior donde se muestra el logo
+ * y el titulo de la vista actual.
+ */
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.dashboard-header .logo-login {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 50%;
+    background-color: #fff;
+}
+
+.dashboard-header h1,
+.dashboard-header h2 {
+    font-size: 1.8rem;
+    color: #333;
+    margin: 0;
+    text-align: center;
+}
+
+
+/**
+ * MENSAJE DE BIENVENIDA
+ */
+.welcome-msg {
+    font-size: 1.3rem;
+    color: #555;
+}
+
+
+/**
+ * CAMPOS DE TEXTO DE FORMULARIOS
+ * -----------------------------------------------------------
+ * Estilos aplicados a campos de busqueda o entrada
+ * dentro de formularios.
+ */
+form input[type="text"] {
+    border-radius: 8px;
+    border: 1.5px solid #ccc;
+    padding: 10px;
+}
+
+form input[type="text"]:focus {
+    border-color: #ff7b00;
+    box-shadow: 0 0 4px rgba(255,123,0,0.5);
+}
+
+
+/**
+ * BOTON PRINCIPAL
+ */
+.btn-primary {
+    background: #ff7b00 !important;
+    border: none !important;
+}
+
+
+/**
+ * CONTENEDOR DEL EXPEDIENTE
+ * -----------------------------------------------------------
+ * Wrapper que centra y limita el ancho del contenido.
+ */
+.expediente-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+
+/**
+ * TABLA DEL EXPEDIENTE
+ * -----------------------------------------------------------
+ * Contenedor visual donde se muestra la tabla
+ * con la informacion de canalizaciones o registros.
+ */
+.tabla-expediente {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #00000015;
+}
+
+
+/**
+ * FILTROS DE BUSQUEDA
+ * -----------------------------------------------------------
+ * Contenedor para selects utilizados como filtros.
+ */
+.filtros-selects {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.filtros-selects select {
+    width: 220px;
+}
+
+
+/**
+ * TARJETAS DE ACCIONES
+ * -----------------------------------------------------------
+ * Tarjetas utilizadas para mostrar accesos o acciones
+ * relacionadas con el expediente del alumno.
+ */
+.acciones-card {
+    background: #ffffff;
+    border: 1px solid #d57317;
+    padding: 12px 15px;
+    border-radius: 12px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 6px;
+    transition: 0.25s ease-in-out;
+    color: #bc8611;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.06);
+}
+
+.acciones-card:hover {
+    box-shadow: 0px 4px 12px rgba(253, 155, 51, 0.996);
+    transform: translateY(-3px);
+}
+
+.acciones-card a {
+    text-decoration: none;
+    color: #dd6617;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.acciones-card a:hover {
+    color: #e3791d;
+    transform: translateX(4px);
+}
+
+
+/**
+ * CONFIGURACION DE TABLAS
+ */
+.table thead th {
+    vertical-align: middle;
+}
+
+.table .btn-sm {
+    padding: .25rem .45rem;
+    font-size: .85rem;
+}
+
+
+/**
+ * BADGES DE ESTATUS
+ * -----------------------------------------------------------
+ * Indicadores visuales del estado de una canalizacion.
+ */
+.badge {
+    padding: .4rem .6rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: .85rem;
+}
+
+.estatus-pendiente {
+    background: #ffd966;
+    color: #735200;
+}
+
+.estatus-en-proceso {
+    background: #ffe0b2;
+    color: #7a4a00;
+}
+
+.estatus-atendida {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+
+/**
+ * LISTA DE FORMULARIOS
+ * -----------------------------------------------------------
+ * Lista donde se muestran archivos o formularios
+ * relacionados con el expediente del alumno.
+ */
+.lista-formularios {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.nombre-archivo {
+    font-weight: 500;
+}
+
+.form-item .btn-ver {
+    background-color: #929292;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.form-item .btn-ver:hover {
+    background-color: #ff9900;
+    transform: translateY(-1px);
+}
+
+
+/**
+ * FOOTER DEL SISTEMA
+ * -----------------------------------------------------------
+ * Pie de pagina mostrado en todas las vistas del sistema.
+ */
+.content-footer.footer {
+    background-color: #ffffff;
+    color: #333;
+    padding: 8px 30px;
+    font-size: 0.9rem;
+    margin-left: 220px;
+    width: calc(100% - 220px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.footer-link {
+    color: #ff7f00;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+
+/**
+ * DISEÑO RESPONSIVE
+ * -----------------------------------------------------------
+ * Ajustes visuales para dispositivos moviles.
+ */
+@media (max-width: 768px) {
+    .content-footer.footer {
+        margin-left: 0;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 8px 15px;
+        gap: 5px;
+    }
+
+    .footer-right {
+        margin-top: 5px;
+    }
+}
+
+
+/**
+ * AJUSTE BOTON CAMBIAR CONTRASENA
+ * -----------------------------------------------------------
+ * Correccion de alineacion para el enlace de
+ * cambio de contrasena en el menu.
+ */
+.inner-pass {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.text-pass {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.titulo-cambiar,
+.titulo-contrasena {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+
+/**
+ * AJUSTE DE ICONO EN MENU
+ * -----------------------------------------------------------
+ * Evita que el icono se desplace cuando
+ * otro elemento del menu esta activo.
+ */
+.nav-link .inner-pass i {
+    flex-shrink: 0;
+}

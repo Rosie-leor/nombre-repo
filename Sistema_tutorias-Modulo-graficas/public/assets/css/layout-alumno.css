@@ -1,0 +1,518 @@
+/**
+ * LAYOUT-ALUMNO.CSS
+ * ------------------------------------------------------------
+ * Hoja de estilos para el layout del panel del alumno.
+ * Define la estructura del menu lateral, area principal
+ * de contenido, encabezado del dashboard, footer y
+ * formularios utilizados dentro del sistema.
+ */
+
+
+/**
+ * MENU LATERAL PRINCIPAL
+ * ------------------------------------------------------------
+ * Contenedor del menu vertical fijo utilizado
+ * en la interfaz del panel del alumno.
+ */
+.layout-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: #5c5c5c;
+  border-right: 1px solid #5c5c5c;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-left: 15px;
+  z-index: 1050;
+}
+
+/**
+ * TITULO PRINCIPAL DEL MENU
+ */
+.layout-menu .menu-titulo {
+  font-size: 1.8rem;        
+  font-weight: 600;
+  color: white;
+  font-family: inherit;
+  margin-left: 25px;        
+  text-align: left;         
+}
+
+/**
+ * SUBTITULO DEL MENU
+ */
+.menu-subtitulo {
+  font-size: 1.8rem;      
+  font-weight: 600;
+  color: white;
+  font-family: inherit;
+  margin-left: 35px;        
+  text-align: left;
+}
+
+
+/**
+ * ENLACES DE NAVEGACION
+ * ------------------------------------------------------------
+ * Estilos base para los links del menu lateral.
+ */
+.layout-menu .nav-link {
+  color: #fff !important;
+  transition: background 0.2s, color 0.2s;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  display: inline-block;
+  width: 190px;
+  padding: 10px 8px; 
+  border-radius: 4px; 
+}
+
+/**
+ * EFECTO HOVER EN LINKS DEL MENU
+ */
+.layout-menu .nav-link:hover {
+  background-color: #ff8a00 !important;
+  color: #fff !important;
+}
+
+/**
+ * LINK ACTIVO DEL MENU
+ */
+.layout-menu .nav-link.active {
+  background-color: #ff8a00 !important;
+  color: #fff !important;
+}
+
+
+/**
+ * CONTENIDO PRINCIPAL
+ * ------------------------------------------------------------
+ * Area donde se muestra el contenido principal
+ * del dashboard del alumno.
+ */
+.main-content {
+  margin-left: 220px;
+  padding: 30px;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+
+/**
+ * ENCABEZADO DEL DASHBOARD
+ * ------------------------------------------------------------
+ * Contenedor del logo y titulo del panel.
+ */
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/**
+ * LOGO DEL DASHBOARD
+ */
+.dashboard-header .logo-login {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+/**
+ * TITULO PRINCIPAL DEL DASHBOARD
+ */
+.dashboard-header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  color: #333;
+}
+
+/**
+ * MENSAJE DE BIENVENIDA
+ */
+.welcome-msg {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+
+/**
+ * SECCION DE CONTENIDO
+ * ------------------------------------------------------------
+ * Tarjeta visual que contiene las secciones
+ * internas del panel.
+ */
+.section-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+/**
+ * CONTENIDO PRINCIPAL AJUSTADO
+ * ------------------------------------------------------------
+ * Ajuste de espaciado inferior del layout.
+ */
+.main-content {
+    margin-left: 220px;           
+    padding: 30px 30px 10px 30px; 
+    background-color: #ffffff;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+
+/**
+ * TARJETA DE CONTENIDO
+ */
+.section-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 10px; 
+}
+
+
+/**
+ * FOOTER DEL PANEL
+ * ------------------------------------------------------------
+ * Pie de pagina del sistema dentro del layout.
+ */
+.content-footer.footer {
+    background-color: #ffffff; 
+    color: #333;
+    padding: 8px 30px;          
+    font-size: 0.9rem;
+    
+    margin-left: 220px;      
+    width: calc(100% - 220px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+
+    border-top: none;        
+}
+
+/**
+ * ENLACES DEL FOOTER
+ */
+.footer-link {
+    color: #ff7f00; 
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+
+/**
+ * RESPONSIVE FOOTER
+ * ------------------------------------------------------------
+ * Ajustes para dispositivos moviles.
+ */
+@media (max-width: 768px) {
+    .content-footer.footer {
+        margin-left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+        padding: 8px 15px;
+    }
+
+    .footer-right {
+        margin-top: 5px;
+    }
+
+
+/**
+ * CONTENEDOR DE INFORMACION ACADEMICA
+ */
+.contenedor-academico {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-top: 25px;
+}
+
+/**
+ * TITULO DE SECCION
+ */
+.titulo-seccion {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #ff7b00;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/**
+ * INFORMACION ACADEMICA
+ */
+.info-academica p {
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+/**
+ * TEXTO DEL MENU VERTICAL
+ */
+.menu-vertical .menu-header-text {
+    color: #ffffff !important; 
+    font-weight: normal;
+    text-transform: lowercase;
+}
+
+/**
+ * FORMULARIO DE EDICION
+ */
+.edit-form {
+    background: #f9fafc;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 20px;
+    max-width: 600px;
+}
+
+/**
+ * GRUPOS DE FORMULARIO
+ */
+.edit-form .form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/**
+ * CAMPOS DE FORMULARIO
+ */
+.edit-form input, 
+.edit-form select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/**
+ * CONTENEDOR DE BOTONES
+ */
+.btn-container {
+    margin-top: 20px;
+}
+
+/**
+ * BOTON GUARDAR
+ */
+.btn-guardar {
+    background: #2b3a67;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-guardar:hover {
+    background: #3b4a87;
+}
+
+/**
+ * BOTON CANCELAR
+ */
+.btn-cancelar {
+    background: #d9534f;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.btn-cancelar:hover {
+    background: #c9302c;
+}
+}
+
+
+/**
+ * CONTENEDOR CAMBIO DE PASSWORD
+ * ------------------------------------------------------------
+ * Tarjeta utilizada para la vista de cambio de contraseña.
+ */
+.password-container {
+  background: #ffffff;
+  padding: 30px;
+  max-width: 500px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/**
+ * TITULO DE PASSWORD
+ */
+.password-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/**
+ * FORMULARIO DE PASSWORD
+ */
+.form-password {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/**
+ * LABELS PASSWORD
+ */
+.form-password label {
+  font-weight: 600;
+  color: #444;
+}
+
+/**
+ * INPUTS PASSWORD
+ */
+.form-password input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.form-password input:focus {
+  border-color: #3c3c3c;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+/**
+ * BOTON FORMULARIO PASSWORD
+ */
+.form-password button {
+  background: #3c3c3c;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.form-password button:hover {
+  background: #ff9900;
+}
+
+
+/**
+ * MENSAJES DE ALERTA
+ */
+.alert {
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/**
+ * ALERTA EXITO
+ */
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+/**
+ * ALERTA ERROR
+ */
+.alert-error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+
+/**
+ * LINK CAMBIAR PASSWORD
+ * ------------------------------------------------------------
+ * Estilos del enlace dentro del menu lateral
+ * para cambiar la contraseña del usuario.
+ */
+.cambiar-pass-link {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  text-align: left !important;
+  width: 190px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.cambiar-pass-link {
+    display: flex !important;
+    align-items: center !important;
+    height: 45px !important;     
+    padding: 0 8px !important;     
+}
+
+/**
+ * CONTENEDOR INTERNO PASSWORD LINK
+ */
+.inner-pass {
+    display: flex;
+    flex-direction: row;
+    align-items: center !important;
+    gap: 10px;
+    width: 100%;
+}
+
+/**
+ * ICONO PASSWORD
+ */
+.inner-pass i.bx-key {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin-left: 4px !important;   
+    margin-right: -2px !important;  
+}
+
+/**
+ * TEXTO PASSWORD
+ */
+.text-pass {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}

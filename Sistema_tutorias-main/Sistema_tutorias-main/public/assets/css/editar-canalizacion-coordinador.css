@@ -1,0 +1,156 @@
+/**
+ * HOJA DE ESTILOS
+ * -------------------------------------------------------
+ * Estilos utilizados en la vista de edicion de
+ * canalizacion por parte del coordinador.
+ * Define el contenedor principal, formulario,
+ * campos de entrada y botones de accion.
+ */
+
+
+/**
+ * CONTENEDOR PRINCIPAL
+ * -------------------------------------------------------
+ * Contenedor central donde se muestra el formulario
+ * para editar la informacion de una canalizacion.
+ */
+.edit-container {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+/**
+ * TITULO DE LA VISTA
+ * -------------------------------------------------------
+ * Estilo aplicado al encabezado principal de la
+ * pagina de edicion de canalizacion.
+ */
+.edit-container h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+
+/**
+ * LABELS DEL FORMULARIO
+ * -------------------------------------------------------
+ * Estilos aplicados a las etiquetas descriptivas
+ * de cada campo del formulario de edicion.
+ */
+.edit-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+/**
+ * CAMPOS DE ENTRADA
+ * -------------------------------------------------------
+ * Estilos para los campos de entrada del formulario,
+ * incluyendo inputs, selectores y areas de texto.
+ */
+.edit-form input,
+.edit-form select,
+.edit-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cdd1d5;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 15px;
+    transition: .2s;
+}
+
+
+/**
+ * ESTADO FOCUS DE CAMPOS
+ * -------------------------------------------------------
+ * Estilo aplicado cuando un campo del formulario
+ * recibe el foco del usuario.
+ */
+.edit-form input:focus,
+.edit-form select:focus,
+.edit-form textarea:focus {
+    border-color: #1a73e8;
+    outline: none;
+}
+
+
+/**
+ * AREA DE TEXTO
+ * -------------------------------------------------------
+ * Configuracion especifica del textarea utilizado
+ * para escribir descripciones o comentarios.
+ */
+.edit-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+/**
+ * BOTON GUARDAR
+ * -------------------------------------------------------
+ * Boton principal utilizado para guardar los cambios
+ * realizados en la canalizacion.
+ */
+.btn-guardar {
+    background-color: #5c5c5c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+
+/**
+ * EFECTO HOVER BOTON GUARDAR
+ * -------------------------------------------------------
+ * Cambia el color del boton cuando el usuario
+ * pasa el cursor sobre el.
+ */
+.btn-guardar:hover {
+    background-color: #FFA500;
+}
+
+
+/**
+ * BOTON REGRESAR
+ * -------------------------------------------------------
+ * Enlace utilizado para volver a la vista anterior
+ * despues de editar o cancelar la operacion.
+ */
+.btn-regresar {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+
+/**
+ * EFECTO HOVER BOTON REGRESAR
+ * -------------------------------------------------------
+ * Cambia el color del enlace cuando el usuario
+ * pasa el cursor sobre el.
+ */
+.btn-regresar:hover {
+    color: #1a73e8;
+}

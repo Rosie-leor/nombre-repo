@@ -1,0 +1,12 @@
+{
+  "name": "gonza/proyecto-tutorias-mvc",
+  "description": "Sistema web de tutorías con arquitectura MVC",
+  "type": "project",
+  "license": "Apache-2.0",
+  "require-dev": {
+    "phpdocumentor/phpdocumentor": "^3.9"
+  },
+  "require": {
+    "phpoffice/phpspreadsheet": "^5.6"
+  }
+}
